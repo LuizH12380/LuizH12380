@@ -105,12 +105,12 @@ Projetos pessoais para praticar engenharia de ponta a ponta: specs com **OpenSpe
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=LuizH12380&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f1a&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1&include_all_commits=true&count_private=true&locale=pt-br"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizH12380&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f1a&title_color=22d3ee&text_color=cbd5e1&langs_count=8&locale=pt-br"/>
+<img height="170" src="https://raw.githubusercontent.com/LuizH12380/LuizH12380/stats/stats.svg" alt="Estatísticas no GitHub"/>
+<img height="170" src="https://raw.githubusercontent.com/LuizH12380/LuizH12380/stats/langs.svg" alt="Linguagens mais usadas"/>
 
-<img src="https://streak-stats.demolab.com?user=LuizH12380&theme=tokyonight&hide_border=true&background=0b0f1a&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee&locale=pt_BR" width="60%"/>
+<img src="https://raw.githubusercontent.com/LuizH12380/LuizH12380/stats/streak.svg" width="70%" alt="Sequência de contribuições em dias úteis"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LuizH12380&bg_color=0b0f1a&color=cbd5e1&line=22d3ee&point=a78bfa&area=true&area_color=22d3ee&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" width="100%"/>
+<img src="https://raw.githubusercontent.com/LuizH12380/LuizH12380/stats/activity.svg" width="100%" alt="Contribuições nos últimos 31 dias"/>
 
 </div>
 
