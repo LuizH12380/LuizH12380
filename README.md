@@ -38,7 +38,7 @@
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=php,ts,js,go,cs,python,nodejs,nestjs,dotnet,react,nextjs&theme=dark&perline=11" /><br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,prisma,docker,nginx,githubactions,cloudflare,git,linux&theme=dark&perline=10" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,prisma,docker,nginx,aws,terraform,githubactions,cloudflare,git,linux&theme=dark&perline=12" />
 
 </div>
 
@@ -70,6 +70,36 @@
     </td>
   </tr>
 </table>
+
+## 🧪 Projetos open source
+
+Projetos pessoais para praticar engenharia de ponta a ponta: specs com **OpenSpec**, decisões em **ADRs**, **TDD/BDD** e CI verde em todos. Os de AWS são descritos em **Terraform** e testados na **LocalStack**, sem custo de nuvem.
+
+### ☁️ AWS
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [aws-serverless-tickets](https://github.com/LuizH12380/aws-serverless-tickets) | API serverless de chamados com SLA por prioridade | Lambda · API Gateway · DynamoDB |
+| [aws-event-pipeline](https://github.com/LuizH12380/aws-event-pipeline) | Pipeline orientado a eventos com fila de erros (DLQ) e idempotência | S3 · SQS · Lambda |
+| [aws-netdiag-monitor](https://github.com/LuizH12380/aws-netdiag-monitor) | Monitor de rede com métricas, alarmes, dashboard e SLO | EventBridge · CloudWatch · SNS |
+| [aws-static-site-terraform](https://github.com/LuizH12380/aws-static-site-terraform) | Site estático com deploy por OIDC, sem chave fixa | S3 · CloudFront · GitHub Actions |
+
+### 🛰️ Rede, observabilidade e IA
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [status-monitor](https://github.com/LuizH12380/status-monitor) | Página de status sem servidor · [ver ao vivo](https://luizh12380.github.io/status-monitor/) | TypeScript · Actions · Pages |
+| [netdiag-mcp-server](https://github.com/LuizH12380/netdiag-mcp-server) | Servidor MCP com ferramentas de diagnóstico seguras para agentes de IA | Python · MCP |
+| [netdiag-cli](https://github.com/LuizH12380/netdiag-cli) | CLI de diagnóstico de rede: DNS, latência, perda e rota | Python · uv |
+| [agents-md-generator](https://github.com/LuizH12380/agents-md-generator) | Gera um AGENTS.md enxuto a partir do repositório (context engineering) | TypeScript · Node |
+
+### 📐 Engenharia de software
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [support-tickets-api](https://github.com/LuizH12380/support-tickets-api) | API de chamados com DDD estratégico e cenários BDD em português | TypeScript · Fastify |
+| [sdd-starter-kit](https://github.com/LuizH12380/sdd-starter-kit) | Template de repositório com OpenSpec, ADRs e CI prontos | Template · Vitest |
+| [pensar-antes-de-codar](https://github.com/LuizH12380/pensar-antes-de-codar) | Trilha de estudos: SDD, BDD, TDD, ADR, DDD e programação com IA | Docs as Code |
 
 ## 📊 Estatísticas
 
